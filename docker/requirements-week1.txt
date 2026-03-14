@@ -1,0 +1,16 @@
+numpy
+pandas
+scipy
+matplotlib
+jupyterlab
+opencv-python-headless
+pillow
+pyyaml
+tqdm
+onnx
+onnxruntime
+albumentations
+ipykernel
+mmengine
+mmcv-lite>=2.0.0rc4,<2.2.0
+mmdet

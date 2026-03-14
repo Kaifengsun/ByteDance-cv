@@ -1,0 +1,26 @@
+name: bytedance-cv-week1
+channels:
+  - pytorch
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - jupyterlab
+  - opencv
+  - pillow
+  - pyyaml
+  - tqdm
+  - pytorch>=2.3,<3.0
+  - torchvision
+  - torchaudio
+  - cpuonly
+  - onnx
+  - pip:
+      - openmim
+      - albumentations
+      - ipykernel
+      - onnxruntime
